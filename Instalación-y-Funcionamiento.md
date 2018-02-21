@@ -138,5 +138,7 @@ Aquí ocurrió un problema con los raya abajo, simplemente apretar Enter cada ve
 
 # Re-ejecución
 Cuando se ejecuta el programa por primera vez, se va creando un archivo llamado `no_tocarAAAAMM.json`. El objetivo es que en caso que mientras se usa la API, si algo llega a fallar (un acento confunde a la API o parecido) no se pierda todo lo que se lleva. Si se vuelve a ejecutar, primero verá si existe el archivo `no_tocarAAAAMM.json` independiente si existe `encuestas.json`. 
+
 Para la segunda ejecución hay que preocuparse que el archivo `no_tocarAAAAMM.json` no tenga ese nombre (es mejor no borrarlo ya que eventualmente puede tener información util). Recomiendo cambiarle el nombre a `usadoAAAAMM.json`. Solo una vez que esto haya sido realizado, borrar el antiguo archivo `encuestas.json`, y agregar el correspondiente al nuevo período. 
+
 Re-ejecutar.
