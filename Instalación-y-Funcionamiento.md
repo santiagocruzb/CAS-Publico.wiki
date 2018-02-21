@@ -137,4 +137,6 @@ Aquí ocurrió un problema con los raya abajo, simplemente apretar Enter cada ve
 
 
 # Re-ejecución
-Una vez que se ejecute por primera vez el programa, dentro de la carpeta `json`se creará un archivo llamado `no_tocarAAAAMM.json`, donde `AAAA` es el año y `MM` es el mes del último archivo ejecutado. Para analizar un mes nuevo, recomiendo renombrar el archivo a `usadoAAAAMM.json` para no perder información que eventualmente puede ser útil, y `encuestas.json` debe ser borrado y cambiado por las encuestas nuevas transformadas desde CSV a JSON. Solo recién puede ser re-ejecutado el programa.
+Cuando se ejecuta el programa por primera vez, se va creando un archivo llamado `no_tocarAAAAMM.json`. El objetivo es que en caso que mientras se usa la API, si algo llega a fallar (un acento confunde a la API o parecido) no se pierda todo lo que se lleva. Si se vuelve a ejecutar, primero verá si existe el archivo `no_tocarAAAAMM.json` independiente si existe `encuestas.json`. 
+Para la segunda ejecución hay que preocuparse que el archivo `no_tocarAAAAMM.json` no tenga ese nombre (es mejor no borrarlo ya que eventualmente puede tener información util). Recomiendo cambiarle el nombre a `usadoAAAAMM.json`. Solo una vez que esto haya sido realizado, borrar el antiguo archivo `encuestas.json`, y agregar el correspondiente al nuevo período. 
+Re-ejecutar.
