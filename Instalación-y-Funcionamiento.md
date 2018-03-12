@@ -114,7 +114,10 @@ explicitly create credential and re-run the application. For more
 information, please see
 https://developers.google.com/accounts/docs/application-default-credentials.
 ```
-
+Para solucionar esto, hay que volver a definir el usuario y clave de google justo antes de re-ejecutar el programa
+```cmd
+set GOOGLE_APPLICATION_CREDENTIALS=C:\Windows\system32\service-account.json
+```
 # Otros posibles errores
 ```cmd
 (/usr/local/texlive/2015/texmf-dist/tex/latex/amsfonts/umsb.fd)
